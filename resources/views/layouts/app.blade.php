@@ -54,7 +54,7 @@
 	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
 	createChat({
-		webhookUrl: 'http://tering-n8n-d73716-43-128-112-145.traefik.me/webhook/be8f8733-d66f-4d28-9fe3-10f3d304b25d/chat',
+		webhookUrl: 'https://n8n.ngerti.in/webhook/be8f8733-d66f-4d28-9fe3-10f3d304b25d/chat',
         initialMessages: [
 		'Hi hi saya freya!!! 👋',
 		'Selamat datang di SMKN 1 Tering, bagaimana saya bisa membantu Anda hari ini?'
