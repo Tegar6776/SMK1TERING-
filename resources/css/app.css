@@ -1,0 +1,16 @@
+/* resources/css/app.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* opsional: jika masih mau punya CSS var untuk dipakai manual */
+:root {
+	--color-primary: #1b2287;
+	--color-secondary: #ffad00;
+	--color-accent: #9e0b0f;
+	--color-success: #10b981;
+	--color-warning: #ffad00;
+	--color-danger: #9e0b0f;
+	--color-light: #f9fafb;
+	--color-dark: #272727;
+}
